@@ -1,3 +1,3 @@
 Boas vindas à documentação do notaR!
 
-![Como usar "proibidas" ao criar um exercício](https://user-images.githubusercontent.com/1994997/120851852-cac61700-c54f-11eb-97d8-192d0cadaaf0.png)
+![Como usar "proibidas" ao criar um exercício](https://user-images.githubusercontent.com/1994997/120852064-17a9ed80-c550-11eb-9cdf-76165fb91f80.png)
