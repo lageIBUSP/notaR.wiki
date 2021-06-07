@@ -1,5 +1,3 @@
-## Instalação de pacotes R
-
 Para adicionar novos pacotes ao R do notaR, é preciso fazer um _pull request_ no nosso github, editando o arquivo [Docker/R/Dockerfile](https://github.com/lageIBUSP/notaR/blob/main/docker/R/Dockerfile).
 Na parte do arquivo que tem o texto
 
