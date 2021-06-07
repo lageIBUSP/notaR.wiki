@@ -21,23 +21,7 @@ O notaR é um sistema para correção automática de exercícios em linguagem R,
 
 ### Para administradores:
 * [[Instalação de pacotes R]]
-* [[Instalação do notaR]] para um curso novo.
 * [[Documentação técnica]] do notaR.
-
-### Licença
-
-O código fonte do notaR está disponível sob a licença [CC3-Attr-Brazil](http://creativecommons.org/licenses/by/3.0/br/deed.en_US). Isso quer dizer que você pode usar o notaR, alterar seu código e redistribui-lo, desde que você mantenha a licença e indique o autor original do trabalho.
-
-O código do notaR é baseado nos projetos:
-
-  * [Rserve](http://www.rforge.net/Rserve)
-  * [Rserve-php](http://code.google.com/p/rserve-php)
-
-E utiliza recursos de:
-  * [jQuery](http://code.jquery.com/)
-  * [Bootstrap](http://getbootstrap.com/)
-  * [jQuery timepicker](http://trentrichardson.com)
-  * [jQuery latex](http://blog.dreasgrech.com/2009/12/jslatex-jquery-plugin-to-directly-embed.html)
 
 ### Desenvolvimento
 

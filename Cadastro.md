@@ -9,13 +9,13 @@ Antes de cadastrar um exercício, lembre que a correção automática não pode 
 **Importante**: o nome de um exercício deve sempre seguir a convenção "{número da unidade}.{número do exercício} {nome do exercício}", como "1.1 Exemplo".
 
 Lembre que a correção dos exercícios é feita em três etapas, que correspondem a avaliação de:
-  - Precondições (importação de bibliotecas, criação de arquivos de dados)
+  - Precondições (importação de bibliotecas, criação de variáveis para comparar respostas)
   - Resposta enviada pelo aluno
   - Série de testes que avaliam para VERDADEIRO ou FALSO, testando se o exercício foi realizado com sucesso ou não.
 
 Para cadastrar um novo exercício, devem ser fornecidos:
   - **Nome:** será usado para identificar o exercício na home e em todos os relatórios
-  - **HTML:** contém a descrição do exercício que será apresentada para os alunos. A descrição deve ser clara, precisa e deve explicitar o nome e as propriedades de todos os objetos que devem ser criados e serão avaliados.
+  - **Descrição:** contém a descrição ou o enunciado do exercício, que será apresentado para os alunos. A descrição deve ser clara, precisa e deve explicitar o nome e as propriedades de todos os objetos que devem ser criados e serão avaliados. Aceita html, inclusive links, formatação e latex.
   - **Precondições:** contém o código R que deve ser executado ANTES da resposta enviada pelo aluno. Pode ser usada para criar objetos "gabarito" contra os quais as respostas serão verificadas. Use nomes incomuns para esses objetos, para evitar que sejam sobrescritos acidentalmente.
 
 Cada teste corresponde a um comando R que será avaliado após a resposta do aluno. Eles devem avaliar para TRUE caso a resposta seja satisfatória e para FALSE caso contrário. 
@@ -23,21 +23,25 @@ Cada teste corresponde a um comando R que será avaliado após a resposta do alu
 Cada teste deve ser cadastrado com os seguintes campos:
 
   - **Ordem:** indica a ordem na qual os testes serão realizados. Isso é importante pois apenas a dica que aparecer primeiro (ou seja, de menor ordem) será mostrada para uma determinada tentativa do aluno. Assim, tente organizar os testes de forma que os primeiros testes verificam se os objetos solicitados existem, DEPOIS verifique propriedades, etc.
-  - **Peso:** número inteiro usado para dar peso maior para algumas condições. O peso mínimo é 1, e o máximo é um inteiro muito grande (mas tente usar pesos até 10).
+  - **Peso:** número usado para dar peso maior para algumas condições. A nota final é ponderada usando esses pesos.
   - **Condição:** comando R que será avaliado. Veja alguns nas dicas, abaixo.
-  - **Dica:** qual será a mensagem retornada para o aluno caso esse teste avalie para FALSE. Deve ser clara e indicativa do que aluno deve fazer para corrigir o problema.
+  - **Dica:** qual será a mensagem retornada para o aluno caso esse teste avalie para FALSE (falhe no teste). Deve ser clara e indicativa do que aluno deve fazer para corrigir o problema.
 
-Você pode usar os botões em forma de seta ao lado do número de cada teste para reordena-los. Não se preocupe se algum teste ficar em branco nessa página. Apenas os testes com condições preenchidas serão usados para computar a nota.
+Você pode arrastar os testes para reordená-los. Use os botões de + e - ao lado dos testes para remover testes ou adicionar novos.
 
 ### Equações 
 
 Para inserir equações em um exercício, use a marcação &lt;span class="latex"&gt;&lt;/span&gt; e insira a equação em LaTeX. Veja exemplos nos exercícios já cadastrados.
 
-### Impedimentos 
+### Funções proibidas
 
-Por efeitos didáticos, às vezes é interessante impedir que os alunos utilizem alguma função do R. Por exemplo, se o exercício é construir uma função que calcula a variância de um vetor, não deve ser possível usar a função *var*. Cadastre essas funções nos impedimentos do exercício.
+Por efeitos didáticos, às vezes é interessante impedir que os alunos utilizem alguma função do R. Por exemplo, se o exercício é construir uma função que calcula a variância de um vetor, não deve ser possível usar a função *var*.
 
-**Cuidado:** Evite impedir nomes muito curtos ou genéricos, pois a busca pelas funções impedidas é feita por texto. Assim, se você proibir o uso da função "c", nenhum script poderá conter a letra "c" em nenhuma posição!
+Para impedir que os alunos usem certas funções dentro de um exercício específico, use a função `proibir("nome da função")` nas pré-condições, e depois, chame a função `proibidas()` nos testes do exercício.
+
+Note que a função `proibir` não impede o aluno de usar a função proibida. O script será executado normalmente, mas o uso da função proibida ficará registrado, e poderá ser verificado com a função `proibidas`. 
+
+![Como usar "proibidas" ao criar um exercício](https://user-images.githubusercontent.com/1994997/120852064-17a9ed80-c550-11eb-9cdf-76165fb91f80.png
 
 ### Arquivos 
 
@@ -45,7 +49,7 @@ O notaR cria um diretório temporário para cada exercício corrigido, contendo 
 
 Nesse diretório também estão os arquivos que serão utilizados pelo script dos alunos. O notaR copia automaticamente todos os arquivos de dados disponíveis para essa área de trabalho antes da execução dos exercícios. 
 
-Veja mais detalhes sobre arquivos e proibições na página [[Gerenciando arquivos e proibições]].
+Veja mais detalhes sobre arquivos na página [[Gerenciar arquivos]].
 
 ### Dicas para construção dos testes
 
@@ -71,22 +75,22 @@ Veja mais detalhes sobre arquivos e proibições na página [[Gerenciando arquiv
 
   * Uma boa distribuição dos pesos deve deixar os testes triviais com menos de 50% da nota.
 
-  * Cuidado ao comparar números reais (floating point). Às vezes, alterar a ordem de uma conta pode causar diferenças perto da décima sexta casa decimal. Arredonde os números para dez casas antes de fazer a comparação:
+  * Cuidado ao comparar números reais (floating point). Às vezes, alterar a ordem de uma conta pode causar diferenças perto da décima sexta casa decimal. Em vez de usar `identical`, use sempre a função `eq` para números ou vetores de números!
 ```R
   > identical (1/3, 4/3 - 1)
   [1] FALSE
-  > identical (round(1/3,10), round(4/3 - 1,10))
+  > eq (1/3, 4/3 - 1)
   [1] TRUE
 ```
 
-  * A função **eq** pode ser usada para comparar números reais - mais documentação é necessária aqui.
-
 ## Editando exercícios 
 
-Para editar um exercício que já foi cadastrado, clique na imagem de caneta ao lado do nome do exercício na página inicial. Você será redirecionado para uma página idêntica a do cadastro de um novo exercício.
+Para editar um exercício que já foi cadastrado, clique no botão de editar. Você será redirecionado para uma página idêntica a do cadastro de um novo exercício.
 
 **EVITE** alterar exercícios durante a execução do curso: isso pode causar inconsistências entre as notas dos alunos que entregaram as diferentes versões.
 
 ## Removendo exercícios 
 
-Por uma questão de segurança dos dados, não há nenhuma forma de remover exercícios cadastrados através da interface web. Se for realmente necessário, peça a um administrador do sistema que remova os dados referentes a esse exercício das tabelas "prazo", "nota", "teste", e por último, "exercicio".
+Por uma questão de segurança dos dados, não há nenhuma forma de remover exercícios cadastrados através da interface web que tenham pelo menos uma nota cadastrada ou prazo associado.
+
+Ao invés de remover, você pode salvar o arquivo como rascunho. Assim, ele não ficará visível para os alunos ou visitantes.
