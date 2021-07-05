@@ -3,7 +3,7 @@
 ## Um sistema para notas automatizadas em cursos que utilizam a linguagem R
 _Mali Oz Salles, Junho de 2021_
 
-**Esta é a página de ajuda do notaR. Para usar o sistema, vá para http://200.144.255.215/notar/**
+**Esta é a página de ajuda do notaR. Para usar o sistema, vá para http://notar.ib.usp.br/**
 
 ## Resumo
 
