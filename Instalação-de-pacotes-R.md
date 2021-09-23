@@ -10,11 +10,9 @@ RUN install.r Rserve \
 
 basta adicionar novas linhas com nomes dos pacotes, lembrando de terminar as linhas não-finais em `\`.
 
-## Adicionando pacotes ao seu servidor local do notaR
+Depois disso, é preciso rodar o script `deploy.sh` para reconstruir o container de docker que contém o R a partir do arquivo editado. Isso pode ser um pouco demorado, já que todos os pacotes serão reinstalados. Por outro lado, com isso podemos garantir que o ambiente R seja exatamente igual entre todas as instalações.
 
-Após modificar esse arquivo, rode o script `deploy.sh`. Com isso, o container de docker que contém o R será reconstruído, com os novos pacotes.
-
-## Adicionando pacotes ao http://notar.ib.usp.br
+## Para adicionar/atualizar os pacotes do http://notar.ib.usp.br
 
 Adicionar pacotes modifica o código do notaR. Por isso, é preciso fazer um _pull request_ com essa modificação.
 Quando o _pull request_ for aprovado, o github mandará uma instrução para o notaR baixar o novo código e rodar os scripts de deploy, instalando os pacotes automaticamente!
