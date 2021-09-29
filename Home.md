@@ -20,6 +20,7 @@ O notaR é um sistema para correção automática de exercícios em linguagem R,
 * [[Comandos proibidos]]
 
 ### Para administradores:
+* [[NotaR fora do ar: o que fazer?]]
 * [[Instalação de pacotes R]]
 * [[Documentação técnica]] do notaR.
 
