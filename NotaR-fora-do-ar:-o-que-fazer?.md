@@ -1,5 +1,5 @@
-Quando o NotaR cai, seja por algum erro na manutenção ou algum problema no servidor, basta refazer o deploy.
+Quando o NotaR cai, seja por algum erro na manutenção ou algum problema no servidor, a primeira coisa a fazer é registrar o erro [neste issue](https://github.com/lageIBUSP/notaR/issues/39). Por favor adicione o máximo possível de informações no seu comentário. Se possível, faça login no servidor, execute `docker ps`, verifique se os contêiners `app`, `r` e `mysql` estão no ar, e, se não, procure os logs do docker (`journalctl -u docker`) para ver se há log de erro.
 
-Para isso, mande executar a github action clicando em "re-run jobs" e "re-run all jobs" na [página da action](https://github.com/lageIBUSP/notaR/runs/3748211899?check_suite_focus=true).
+Para restaurar o notaR, mande executar a github action clicando em "re-run jobs" e "re-run all jobs" na [página da action](https://github.com/lageIBUSP/notaR/runs/3748211899?check_suite_focus=true).
 
 Alternativamente, faça login no servidor, navegue até a pasta do notaR, faça login com o usuário docker (usando sudo su) e execute `./deploy.sh`.
