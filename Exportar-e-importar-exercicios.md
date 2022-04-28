@@ -1,8 +1,10 @@
 Cada exercício pode ser exportado para um arquivo de texto em formato [Yaml](https://yaml.org/). Esse arquivo pode ser modificado e usado para editar o exercício existente, ou criar novos exercícios. É possível exportar todos os exercícios existentes em formato Zip, mas a importação deve ser feita um a um para evitar erros.
 
-# Documentação do formato Yaml para importação de exercícios
+# Documentação do formato
 
 Yaml é um formato simples de escrever e ler, que pode ser lido facilmente por programas, e que pode ser combinado com outros formatos como Markdown. Saiba mais sobre Yaml na [Wikipedia](https://pt.wikipedia.org/wiki/YAML) ou na [Página Oficial Yaml.org](https://yaml.org/).
+
+## Exemplo
 
 Um arquivo de um exercício simples vai se parecer com isto:
 
