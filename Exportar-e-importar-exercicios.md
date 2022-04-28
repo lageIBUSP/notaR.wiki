@@ -20,8 +20,8 @@ precondicoes: |-
 
     teste_fruta <- "morango"
 testes:
-    - { condicao: exists("fruta"), dica: Não existe a variável fruta!, peso: 1.0 }
-    - { condicao: fruta==teste_fruta, dica: A variável tem o valor errado., peso: 1.0 }
+    - { condicao: 'exists("fruta")', dica: 'Não existe a variável fruta!', peso: 1.0 }
+    - { condicao: 'fruta==teste_fruta', dica: 'A variável tem o valor errado.', peso: 1.0 }
 ```
 
 ## Estrutura básica
@@ -69,12 +69,12 @@ Os testes podem ser escritos com chaves e vírgulas em uma linha só, como no ex
 ```yaml
 testes:
     -  
-        condicao: exists("fruta")
-        dica: Não existe a variável fruta!
+        condicao: 'exists("fruta")'
+        dica: 'Não existe a variável fruta!'
         peso: 1.0
     -  
-        condicao: fruta==teste_fruta
-        dica: A variável tem o valor errado.
+        condicao: 'fruta==teste_fruta'
+        dica: 'A variável tem o valor errado.'
         peso: 1.0
 ```
 
