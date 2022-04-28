@@ -1,7 +1,7 @@
 # notaR
 
 ## Um sistema para notas automatizadas em cursos que utilizam a linguagem R
-_Mali Oz Salles, Junho de 2021_
+_Mali Oz Salles, Maio de 2022_
 
 **Esta é a página de ajuda do notaR. Para usar o sistema, vá para http://notar.ib.usp.br/**
 
@@ -12,14 +12,18 @@ O notaR é um sistema para correção automática de exercícios em linguagem R,
 ## Páginas de ajuda
 ### Para alunos:
 * [[Como submeter respostas]]
+* [[Cadastro e recuperação de senha]]
 
 ### Para professores:
-* [[Cadastro]] de exercícios.
-* [[Gerenciar turmas]], alunos e prazos.
-* [[Gerenciar arquivos]].
+* [[Cadastro]] de exercícios
+* [[Exportar e importar exercicios]]
+* [[Gerenciar turmas]], alunos e prazos
+* [[Gerenciar arquivos]]
 * [[Comandos proibidos]]
 
 ### Para administradores:
+* [[Como instalar o seu próprio notaR]]
+* [[Como atualizar o notaR]]
 * [[NotaR fora do ar: o que fazer?]]
 * [[Instalação de pacotes R]]
 * [[Documentação técnica]] do notaR.
