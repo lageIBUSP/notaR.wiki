@@ -23,3 +23,22 @@ Na página de edição de exercício, use o botão 'importar dados de arquivo'. 
 
 Yaml é um formato simples de escrever e ler, que pode ser lido facilmente por programas, e que pode ser combinado com outros formatos como Markdown. Saiba mais sobre Yaml na [Wikipedia](https://pt.wikipedia.org/wiki/YAML) ou na [Página Oficial Yaml.org](https://yaml.org/).
 
+Um arquivo de um exercício simples vai se parecer com isto:
+
+```yaml
+name: '101.1: Título do Exercício'
+description: |-
+    Este é um exercício de exemplo. Este é o enunciado do exercício. 
+
+    Eu sou o <a href="http://notar.ib.usp.br">notaR</a>, uma plataforma de correção automática de exercícios do R!
+    O notaR funciona executando o script (código) que você envia e verificando se esse script cumpre os requisitos do exercício.
+
+    Crie uma variável chamada `fruta` que tenha o valor `morango`.
+precondicoes: |-
+    library(bbmle)
+
+    teste_fruta <- "morango"
+testes:
+    - { condicao: exists("fruta"), dica: Não existe a variável fruta!, peso: 1.0 }
+    - { condicao: fruta==teste_fruta, dica: A variável tem o valor errado., peso: 1.0 }
+```
