@@ -15,7 +15,7 @@ O notaR é um sistema para correção automática de exercícios em linguagem R,
 * [[Cadastro e recuperação de senha]]
 
 ### Para professores:
-* [[Cadastro]] de exercícios
+* [[Cadastro de exercícios]]
 * [[Exportar e importar exercicios]]
 * [[Gerenciar turmas]], alunos e prazos
 * [[Gerenciar arquivos]]
