@@ -53,7 +53,7 @@ O arquivo deve conter campos nomeados, com um `:` indicando a separação entre 
 
 O conteúdo do campo pode estar todo em uma linha, ou estar em múltiplas linhas, desde que identificado e identado corretamente.
 Campos em uma linha só devem estar no formato `nome: conteúdo`, enquanto campos multilinha terão a estrutura:
-```
+```yaml
 nome: <sinal>
     conteúdo linha 1
     conteúdo linha 2
@@ -89,7 +89,7 @@ Cada teste deve ser iniciado em um nova linha, com identação de 4 espaços, e 
 
 Os testes podem ser escritos com chaves e vírgulas em uma linha só, como no exemplo acima, ou com identação, em várias linhas, como abaixo:
 
-```
+```yaml
 testes:
     -  
         condicao: exists("fruta")
