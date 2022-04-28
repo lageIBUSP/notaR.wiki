@@ -1,7 +1,3 @@
-# Cadastro de exercícios 
-
-## Criando novos exercícios
-
 Usuários administradores do notaR podem criar novos exercícios através da página de cadastro. 
 
 Antes de cadastrar um exercício, lembre que a correção automática não pode ser usada em questões dissertativas ou de interpretação. Mesmo nas questões que forem corrigidas automaticamente, é importante existir uma "segunda passada" por um humano de vez em quando, para poder fazer comentários sobre estilo, forma, identação, etc, assuntos que o corretor automático vai ignorar e que são importantes para gerar código que pode ser lido por seus colegas!
