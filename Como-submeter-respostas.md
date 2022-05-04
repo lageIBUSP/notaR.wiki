@@ -1,14 +1,24 @@
-# Página inicial 
+# Onde achar exercícios e prazos
 
-A página inicial do notaR traz a lista de todos os exercícios cadastrados. Você não precisa resolver todos: a lista superior traz os exercícios obrigatórios para a sua turma, e a inferior tem exercícios extras que não serão considerados na sua avaliação final.
+A página [Exercícios](https://notar.ib.usp.br/exercicio) traz a lista de todos os exercícios cadastrados. Você não precisa resolver todos. Para ver os exercícios obrigatórios para sua turma, entre na página da sua turma, ou no seu próprio perfil. 
 
-Cada exercício mostra ao lado do nome a sua melhor nota e o prazo para entrega. Você ainda poderá tentar resolver um exercício depois do prazo terminar, mas sua nota não será considerada.
+No seu perfil, você pode ver as listas de exercícios com prazos futuros e passados. Cada exercício mostra ao lado do nome a sua melhor nota e o prazo para entrega. Você ainda poderá tentar resolver um exercício depois do prazo terminar, mas sua nota não será considerada.
 
 # Submetendo respostas 
 
-A página de cada exercício traz o enunciado e uma caixa de submissão de arquivos. Escreva o script com a resposta em um arquivo de texto simples (**Nunca** use ferramentas como o Microsoft Word), salve no seu computador e envie  usando o botão ok. Você pode usar o nome e extensão de arquivo que quiser.
+A página de cada exercício traz o enunciado e duas formas de submissão de resposta: por arquivo e por caixa de texto.
 
-O corretor vai executar o seu código e dar um aproveitamento de 0 a 100% baseado em quantas condições você cumprir. Se o seu aproveitamento for menor do que 100%, a caixa azul vai trazer uma dica de como melhorar. Você pode submeter quantas tentativas quiser até o prazo final: apenas a sua melhor nota será considerada.
+## Submetendo resposta por arquivo
+
+Escreva o script com a resposta em um arquivo de texto simples (**Nunca** use ferramentas como o Microsoft Word), salve no seu computador e envie usando o botão `Envie um arquivo`. Você pode usar o nome de arquivo que quiser, mas use a extensão `.R`.
+
+## Submetendo resposta pela caixa de texto
+
+Copie ou escreva o seu código na caixa de resposta e envie usando o botão `Enviar`.
+
+## Correção
+
+O corretor vai executar o seu código e dar um aproveitamento de 0 a 100% baseado em quantas condições você cumprir. O resultado da correção aparecerá abaixo da caixa de envio de resposta. Se o seu aproveitamento for menor do que 100%, a caixa vai trazer uma dica de como melhorar. Você pode submeter quantas tentativas quiser até o prazo final: apenas a sua melhor nota será considerada.
 
 Sugestões:
 
