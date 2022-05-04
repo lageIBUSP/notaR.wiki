@@ -1,6 +1,6 @@
 # Onde achar exercícios e prazos
 
-A página [Exercícios](https://notar.ib.usp.br/exercicio) traz a lista de todos os exercícios cadastrados. Você não precisa resolver todos. Para ver os exercícios obrigatórios para sua turma, entre na página da sua turma, ou no seu próprio perfil. 
+A página [Exercícios](http://notar.ib.usp.br/exercicio) traz a lista de todos os exercícios cadastrados. Você não precisa resolver todos. Para ver os exercícios obrigatórios para sua turma, entre na página da sua turma, ou no seu próprio perfil. 
 
 No seu perfil, você pode ver as listas de exercícios com prazos futuros e passados. Cada exercício mostra ao lado do nome a sua melhor nota e o prazo para entrega. Você ainda poderá tentar resolver um exercício depois do prazo terminar, mas sua nota não será considerada.
 
