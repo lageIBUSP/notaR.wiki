@@ -13,10 +13,9 @@ Isso deve ser feito antes do início do curso para que os alunos saibam quais ex
 
 # Cadastrando alunos 
 
-Clique em "Editar" na página da turma. Nesta página, você pode adicionar uma lista de e-mails dos alunos, com um e-mail por linha. Se houver algum e-mail inválido, ou por exemplo vírgulas, o cadastro não será aceito.
+Clique em "Editar" na página da turma. Nesta página, você pode adicionar uma lista de e-mails dos alunos, com um e-mail por linha. Se houver algum e-mail inválido, ou por exemplo vírgulas, o cadastro não será aceito. Alunos adicionados dessa forma serão criados sem nome, e com uma senha padrão para a turma. Os alunos podem mudar isso depois quando fizerem login.
 
-Alunos adicionados dessa forma serão criados sem nome, e com uma senha padrão para a turma. Os alunos podem mudar isso depois quando fizerem login.
-Se algum aluno listado já é usuário do notaR, a conta existente será adicionada à turma.
+Se algum aluno listado já é usuário do notaR, a conta existente será adicionada à turma. A senha do aluno não será alterada.
 
 Após criar os alunos, você pode editar o perfil dos alunos individualmente, para alterar o login, senha e turma de cada um, ou pode dar permissão de administrador.
 **IMPORTANTE**, dê permissão de administrador apenas para professores ou monitores. Administradores tem acesso total ao sistema e podem modificar ou deletar elementos do sistema.
